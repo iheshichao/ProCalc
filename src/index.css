@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@utility theme-card {
+  background-color: white;
+  box-shadow: 0 32px 64px -12px rgba(0, 0, 0, 0.1);
+  border-radius: 40px;
+  border: 1px solid var(--color-slate-200);
+}
+
+@utility calc-btn-number {
+  @apply flex items-center justify-center rounded-2xl bg-white border border-slate-100 shadow-sm transition-all duration-200 text-2xl font-semibold hover:border-slate-300 hover:shadow-md active:scale-95;
+}
+
+@utility calc-btn-op {
+  @apply flex items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 border border-indigo-100 transition-all duration-200 text-xl font-medium hover:bg-indigo-100 active:scale-95;
+}
+
+@utility calc-btn-util {
+  @apply flex items-center justify-center rounded-2xl bg-slate-50 text-slate-400 border border-transparent transition-all duration-200 text-lg font-medium hover:border-slate-200 active:scale-95;
+}
+
+@utility calc-btn-equal {
+  @apply flex items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-200 transition-all duration-200 text-xl font-medium hover:bg-indigo-700 active:scale-95;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-slate-200);
+  border-radius: 10px;
+}

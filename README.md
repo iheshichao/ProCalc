@@ -1,11 +1,36 @@
-<div align="center">
+# ProCalc - 极简几何计算器
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+ProCalc 是一款具有高性能、高精度且界面优雅现代的 Web 计算器应用。它采用了“几何平衡”设计风格，提供极致的视觉体验和流畅的交互逻辑。
 
-  <h1>Built with AI Studio</h2>
+## ✨ 主要特性
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **现代设计**: 采用 "Geometric Balance" 主题，融合了精致的阴影、圆角和排版。
+- **计算历史**: 侧边栏实时展示最近 10 条计算记录，点击记录即可快速复用结果。
+- **高精度计算**: 支持复杂的浮点运算，并提供智能的数字格式化显示。
+- **全键盘支持**: 支持数字键、运算符、回车键和退格键等快捷操作。
+- **丝滑动画**: 基于 `framer-motion` 实现的微交互和过渡效果。
+- **响应式布局**: 适配不同屏幕尺寸，提供桌面级的操作体验。
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🛠️ 技术栈
 
-</div>
+- **框架**: [React 19](https://react.dev/)
+- **基建**: [Vite 6](https://vitejs.dev/)
+- **样式**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **动画**: [Motion (Framer Motion)](https://motion.dev/)
+- **图标**: [Lucide React](https://lucide.dev/)
+- **语言**: TypeScript
+
+## 🚀 快速开始
+
+### ⌨️ 键盘快捷键
+
+- `0-9`: 输入数字
+- `.`: 小数点
+- `+`, `-`, `*`, `/`: 运算符
+- `Enter` 或 `=`: 执行计算
+- `Backspace`: 退格
+- `Escape`: 清屏 (AC)
+
+## 🎨 设计哲学
+
+本应用遵循“形式追随功能”的原则，通过适当的间距和对比度来引导用户的注意力。左侧为核心计算区域，提供沉浸式输入体验；右侧为辅助记录区，让计算过程有迹可循。
